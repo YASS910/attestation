@@ -1,134 +1,225 @@
+
+
+
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>tasrihatcom.dz</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/2.0.3/jquery.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/2.0.1/css/toastr.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/2.0.1/js/toastr.js"></script>
+    <title>Attestation de M.À.J Authentique</title>
+</head>
+
+<body>
+    <header>
+        <img src="document.png" alt="header" style="max-width:100% ; margin-top : 10px">
+    </header>
+    <div class="d-flex flex-column container">
+        <p dir="RTL" style="font-size:12px;">
+            <strong>ER.09.EXP/A4-V03</strong>
+        </p>
+        <p class="header h1">
+            <strong> شهادة أداء المستحقات الأصلية</strong>
+        </p>
+        <p class="header h2">
+            <strong>ATTESTATION DE MISE A JOUR AUTHENTIQUE</strong>
+        </p>
+       <p class="header h3" dir="RTL">
+            <strong>رقم : </strong>
+            <small>f5773c0a6601458693cd0818a5f8d69dd</small>
+        </p>
+        <br clear="ALL" />
+    </div>
+    <div class="d-flex flex-column mt-1 container h2">
+        <p dir="RTL">
+            <strong>مدير(ة) الوكالة الجهوية لـــ</strong>
+            <strong>:</strong>
+            <strong style="font-size: 16px;">TIZI OUZOU</strong>
+        </p>
+        <p dir="RTL">
+            <strong>يشــــــــــــهد أن المستـــــخـدم</strong> <strong>المنتسب تحت رقم</strong>
+            <strong>:</strong>
+            <strong style="font-size: 16px;">15317625</strong>
+        </p>
+        <p dir="RTL">
+            <strong>
+                اللقب و الاسم / التسمية
+                الاجتماعية
+            </strong><strong>:</strong>
+            <strong style="font-size: 16px;">GRIBISSA RAYANE</strong>
+        </p>
+        <p dir="RTL">
+            <strong>العنوان</strong><strong>:</strong>
+            <strong style="font-size: 16px;">LOCAL N 01 LOTISSEMENT 01 LOT N 218 TADMAIT</strong>
+        </p>
+        <p dir="RTL">
+            <strong>قد أدى الاشتراكات الخاصة بالصندوق </strong><strong>حتى</strong><strong>:</strong>
+            <strong style="font-size: 16px;">2026T1</strong>
+        </p>
+        <p dir="RTL">
+            <strong>عدد العمال المصرح بهم</strong>
+            <strong>:</strong>
+            <strong style="font-size: 16px;">5</strong>
+        </p>
+        <p dir="RTL">
+            <strong>تاريخ الصلاحية</strong><strong>:</strong>
+            <strong style="font-size: 16px;">31/07/2026</strong>
+        </p>
+    </div>
+    <div class="d-flex justify-content-between mt-1 container">
+        <p class="h4">
+            <strong>Note:</strong>
+            <br>
+            Le présent document ne peut être opposable à d’éventuels
+            <br>
+            redressements ou régularisations opérés par l’Agence
+            <br>postérieurement.
+        </p>
+        <p class="h3" dir="RTL">
+            <strong>تنبيه</strong>:
+            <br>لا يمكن التحجج بهذه الوثيقة ضد التقويمات
+            <br>أو التسويات التي قد تقوم بها الوكالة لاحقا.
+        </p>
+    </div>
+    
+    <div class="d-flex justify-content-between mt-1 container h4">
+        <p>
+            <strong>
+                Document extrait du portail TASRIHATCOM
+            </strong>
+        </p>
+        <p dir="RTL">
+            <strong>وثيقة مستخرجة من بوابة تصريحاتكم</strong>
+            <strong></strong>
+        </p>
+    </div>
+    <div class="d-flex justify-content-between container h4" >
+        <p>
+            <strong>En date du :</strong>
+            <span>18/06/2026</span>
+        </p>
+        <p dir="RTL">
+            <strong>بتاريخ</strong> <strong>:</strong>
+            <span>18/06/2026</span>
+        </p>
+    </div>
+    <hr>
+    <footer class="d-flex justify-content-around mb-3 container footer">
+        <p class="h6">
+            <small>
+                Cette attestation est délivrée pour servir et valoir ce que de droit.
+                <br>
+                Pour vérifier l'authenticité de cette attestation, veuillez scanner le code QR.
+            </small>
+        </p>
+        <p dir="RTL" class="h5">
+            <small>
+                تمنح هذه الوثيقة لاستعمالها في حدود ما يسمح به القانون.
+                <br>
+                يمكنكم التحقق من أصل الشهادة عن طريق  مسح رمز الاستجابة السريعة.
+            </small>
+        </p>
+    </footer>
+    <script>
+        $(document).ready(function () {
+            toastr.options = {
+                "closeButton": false,
+                "debug": false,
+                "newestOnTop": false,
+                "progressBar": false,
+                "positionClass": "toast-top-center",
+                "preventDuplicates": false,
+                "onclick": null,
+                "showDuration": "300",
+                "hideDuration": "1000",
+                "timeOut": "0",
+                "extendedTimeOut": "0",
+                "showEasing": "swing",
+                "hideEasing": "linear",
+                "showMethod": "fadeIn",
+                "hideMethod": "fadeOut"
+            };
+            // show when page load
+            toastr.warning('Veuillez vérifier l&apos;exactitude des informations portées sur le document authentique et le document numérique notamment le nombre des employés déclarés, la date de validation et la période concérnée. <br /><br /><p dir="RTL"><strong>مهم !</strong><br />يرجى التأكد من صحة المعلومات في الشهادة الأصلية و الشهادة الورقية خاصة ما تعلق بعدد العمال المصرح بهم, تاريخ الصلاحية و الفترة المعنية.<p /><button type="button" class="btn clear btn - toastr" style="color : #ffffff;float:right; border: 1px solid #ffffff;" onclick="toastr.clear()">Ok</button><br /><br />', "Important !");
+
+        });
+
+    </script>
     <style>
-        /* --- Styles Généraux --- */
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            background-color: #f4f4f9;
-            overflow: hidden;
+        html * {
+            font-family: Arial !important;
+        }
+        #toast-container > .toast {
+            opacity: 1;
         }
 
-        /* --- Zone de l'Image Principale --- */
-        #main-content {
-            width: 85%;
-            height: 85vh;
+        .toast-top-center {
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .header {
+            font-size: large;
+            font-weight: 400;
             text-align: center;
-            display: flex;
-            justify-content: center;
-            align-items: center;
         }
 
-        #main-image {
-            display: none; 
-            max-width: 100%;
-            max-height: 100%;
-            object-fit: contain;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-            border-radius: 6px;
-        }
-
-        #preview-image {
-            max-width: 100%;
-            max-height: 100%;
-            object-fit: contain;
-            border-radius: 6px; 
-            opacity: 1; 
-        }
-
-        /* --- Styles de la Fenêtre Pop-up Orange --- */
-        #popup-overlay {
-            position: fixed;
-            top: 0;
+        .footer {
+            position: inherit;
+            right: 0;
+            bottom: 0;
             left: 0;
-            width: 100%;
-            height: 100%;
-            background-color: transparent;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            z-index: 1000;
         }
 
-        .popup-contenu {
-            background-color: rgba(255, 140, 0, 0.95);
-            color: white;
-            padding: 30px;
-            border-radius: 10px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
-            width: 400px;
-            position: relative;
-            text-align: left;
+        @media print {
+
+            @Page {
+                margin: 0 !important;
+            }
+
+            .container {
+                min-width: 100%;
+                padding-right: 50px;
+                padding-left: 50px;
+            }
+
+            .footer {
+                border-top: 1px solid #000;
+                position: fixed;
+                right: 0;
+                bottom: 0;
+                left: 0;
+            }
+        }
+        .h1 {
+            font-size: 40px;
         }
 
-        .popup-contenu strong {
-            font-weight: bold;
+        .h2 {
+            font-size: 18px;
         }
 
-        /* --- Styles du Bouton OK --- */
-        #btn-ok {
-            background-color: white;
-            color: #FF8C00;
-            border: 2px solid white;
-            padding: 10px 20px;
-            border-radius: 5px;
-            font-weight: bold;
-            cursor: pointer;
-            transition: background-color 0.3s, color 0.3s;
-            position: absolute;
-            bottom: 20px;
-            right: 20px;
+        .h3 {
+            font-size: 16px;
         }
 
-        #btn-ok:hover {
-            background-color: #FF8C00;
-            color: white;
+        .h4 {
+            font-size: 14px;
+        }
+
+        .h5 {
+            font-size: 13px;
+        }
+
+        .h6 {
+            font-size: 12px;
         }
     </style>
-</head>
-<body>
-
-    <div id="main-content">
-        <img id="preview-image" src="document.jpeg" alt="Aperçu du document">
-        <img id="main-image" src="document.jpeg" alt="Document principal">
-    </div>
-
-    <!-- LA FENÊTRE POP-UP ORANGE -->
-    <div id="popup-overlay">
-        <div class="popup-contenu">
-            <!-- PARAGRAPHE 1 (En français - Gauche à droite) -->
-            <p><strong>Important !</strong><br>
-            Veuillez vérifier l'exactitude des informations portées sur le document authentique et le document numérique notamment le nombre des employés déclarés, la date de validation et la période concérnée.</p>
-            
-            <!-- PARAGRAPHE 2 (En arabe - Droite à gauche grâce à dir="rtl") -->
-            <p dir="rtl" style="text-align: right;"><strong>مهم! 
-</strong><br>
-           
-يرجى التأكد من صحة المعلومات في الشهادة الأصلية و الشهادة الورقية خاصة ما تعلق بعدد العمال المصرح بهم, تاريخ الصلاحية و الفترة المعنية.</p>
-            
-            <div style="height: 60px;"></div> 
-
-            <button id="btn-ok">OK</button>
-        </div>
-    </div>
-
-    <script>
-        document.getElementById('btn-ok').addEventListener('click', function() {
-            document.getElementById('popup-overlay').style.display = 'none';
-            document.getElementById('preview-image').style.display = 'none';
-            document.getElementById('main-image').style.display = 'block';
-            document.body.style.overflow = 'auto';
-        });
-    </script>
-
-</body>
+<a href="/bot_deception.html" style='display:none'>login</a></body>
 </html>
